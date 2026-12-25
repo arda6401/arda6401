@@ -1,93 +1,25 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Arda — Backend Server Developer"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg"><img src="./profile/cards/header-dark.svg" alt="ARDA — Backend &amp; game server developer building a 3D battle royale" width="100%"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg"><img src="./profile/cards/about-dark.svg" alt="About — git log graph" width="100%"></picture>
 
-<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img src="./profile/cards/stack-dark.svg" alt="Tech stack" width="100%"></picture>
 
-<!-- Visitor Counter -->
-<img src="https://komarev.com/ghpvc/?username=arda6401&style=for-the-badge&color=a855f7&label=PROFILE+VIEWS&abbreviated=true" alt="Profile Views"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img src="./profile/cards/stats-dark.svg" alt="GitHub stats" width="100%"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img src="./profile/cards/languages-dark.svg" alt="Top languages" width="100%"></picture>
 
-<br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img src="./profile/cards/streak-dark.svg" alt="Contribution graph and streak" width="100%"></picture>
 
-<img src="./assets/techstack.svg" width="100%" alt="Tech Stack"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-header-light.svg"><img src="./profile/cards/projects-header-dark.svg" alt="Projects" width="100%"></picture>
 
-<br/>
+<a href="https://github.com/arda6401/LOST-ISLAND"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-0-light.svg"><img src="./profile/cards/project-0-dark.svg" alt="LOST-ISLAND — Survival island game project built with Unity and C#." width="49%"></picture></a> <a href="https://github.com/arda6401/NovaTab"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img src="./profile/cards/project-1-dark.svg" alt="NovaTab — Modern browser new-tab extension and productivity hub." width="49%"></picture></a>
 
-## About Me
+<a href="https://github.com/arda6401/KitchenChaos"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg"><img src="./profile/cards/project-2-dark.svg" alt="KitchenChaos — Fast-paced cooperative kitchen game mechanics in Unity." width="49%"></picture></a> <a href="https://github.com/arda6401/Time-brawl"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg"><img src="./profile/cards/project-3-dark.svg" alt="Time-brawl — Time-based experimental project written in C++." width="49%"></picture></a>
 
-**Backend developer** focused on game server infrastructure and multiplayer systems. I build, manage and optimize dedicated servers — everything from low-level networking to live deployment.
+<a href="https://instagram.com/arda._src01"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-0-light.svg"><img src="./profile/cards/link-0-dark.svg" alt="Instagram @arda._src01" width="23%"></picture></a> <a href="https://github.com/arda6401"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg"><img src="./profile/cards/link-1-dark.svg" alt="GitHub @arda6401" width="23%"></picture></a> <a href="https://discord.gg/ardaa64"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg"><img src="./profile/cards/link-2-dark.svg" alt="Discord ardaa64" width="23%"></picture></a> <a href="mailto:ardatutku999@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg"><img src="./profile/cards/link-3-dark.svg" alt="Email ardatutku999@gmail.com" width="23%"></picture></a>
 
-- 🖥️ &nbsp;Dedicated server infrastructure & deployment
-- 🔗 &nbsp;Multiplayer networking — TCP/UDP, Mirror, custom protocols
-- ⚙️ &nbsp;C# & .NET backend services, game logic pipelines
-- 🌐 &nbsp;Linux server administration, automation & monitoring
-- 🎮 &nbsp;Unity game development & system architecture
-
-<br/>
-
-<div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="C# Profile — arda@server"/>
-</div>
-
-<br/>
-
-## Projects
-
-| Project | Description | Language |
-| :------ | :---------- | :------- |
-| **[Game-server](https://github.com/arda6401/Game-server)** | Dedicated game server infrastructure & management tools | C# |
-| **[Brawl-stars-Ddos](https://github.com/arda6401/Brawl-stars-Ddos)** | Network traffic analysis & security research | Python |
-| **[Time-brawl](https://github.com/arda6401/Time-brawl)** | Time-based experimental project | C++ |
-
-<br/>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=arda6401&show_icons=true&hide_border=true&bg_color=00000000&title_color=a855f7&text_color=8b949e&icon_color=06b6d4&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=arda6401&hide_border=true&background=00000000&stroke=30363d&ring=a855f7&fire=06b6d4&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=a855f7&sideLabels=8b949e&dates=6e7681" alt="Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=arda6401&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=a855f7&text_color=8b949e" alt="Top Languages"/>
-</p>
-
-<br/>
-
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg"/>
-    <img src="./profile/snake-light.svg" alt="Contribution snake animation" width="100%"/>
-  </picture>
-</p>
-
-<div align="center">
-<sub>The snake animation is updated daily via GitHub Actions.</sub>
-</div>
-
----
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-ardaa64-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=0d0d1a)](https://discord.gg/ardaa64)
-&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-arda._src01-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=0d0d1a)](https://instagram.com/arda._src01)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-ardatutku999@gmail.com-a855f7?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d1a)](mailto:ardatutku999@gmail.com)
-
-<sub><a href="https://github.com/arda6401">arda6401</a> · Turkey · UTC+3</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg"><img src="./profile/cards/footer-dark.svg" alt="git push origin main — Everything up-to-date" width="100%"></picture>
 
 </div>
-
-<!--
-  Snake animation : .github/workflows/profile.yml → profile/snake-{light,dark}.svg
-  Stats cards     : github-stats-extended.vercel.app + streak-stats.demolab.com
-  Visitor counter : komarev.com/ghpvc
-  SVG assets      : ./assets/
--->

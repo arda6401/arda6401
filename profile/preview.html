@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>arda6401 — GitHub Profile Cards Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 20px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    .bar {
+      max-width: 1000px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .bar h1 { font-size: 16px; margin: 0; font-weight: 600; }
+    .btns button {
+      border: 1px solid #30363d;
+      background: #161b22;
+      color: #e6edf3;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      margin-left: 6px;
+    }
+    .btns button.active {
+      background: #E1141A;
+      border-color: #E1141A;
+      color: #fff;
+    }
+    .frame {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #30363d;
+      background: #0d1117;
+      transition: background .2s, border-color .2s;
+    }
+    body.light {
+      background: #f6f8fa;
+      color: #1f2328;
+    }
+    body.light .btns button {
+      background: #ffffff;
+      color: #1f2328;
+      border-color: #d0d7de;
+    }
+    body.light .btns button.active {
+      background: #E1141A;
+      color: #fff;
+      border-color: #E1141A;
+    }
+    body.light .frame {
+      background: #ffffff;
+      border-color: #d0d7de;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+      justify-content: space-between;
+    }
+    .row img, .row a { display: block; }
+    .full img { width: 100%; height: auto; }
+    .pair > * { width: calc(50% - 6px); }
+    .pair img { width: 100%; height: auto; }
+    .quad > * { width: calc(25% - 9px); }
+    .quad img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <h1>arda6401 / README.md — Local Preview (GitHub width ~900px)</h1>
+    <div class="btns">
+      <button id="btn-dark" class="active" onclick="setMode('dark')">Dark mode</button>
+      <button id="btn-light" onclick="setMode('light')">Light mode</button>
+    </div>
+  </div>
+  <div class="frame" id="preview"></div>
+  <script>
+    const preview = document.getElementById('preview');
+    function card(base, alt) {
+      return `<img src="./cards/${base}-${mode}.svg" alt="${alt}">`;
+    }
+    let mode = 'dark';
+    function render() {
+      document.body.classList.toggle('light', mode === 'light');
+      document.getElementById('btn-dark').classList.toggle('active', mode === 'dark');
+      document.getElementById('btn-light').classList.toggle('active', mode === 'light');
+      preview.innerHTML = `
+        <div class="row full">${card('header', 'Header')}</div>
+        <div class="row full">${card('about', 'About')}</div>
+        <div class="row full">${card('stack', 'Stack')}</div>
+        <div class="row full">${card('stats', 'Stats')}</div>
+        <div class="row full">${card('languages', 'Languages')}</div>
+        <div class="row full">${card('streak', 'Streak')}</div>
+        <div class="row full">${card('projects-header', 'Projects')}</div>
+        <div class="row pair">
+          <a href="https://github.com/arda6401/LOST-ISLAND" target="_blank">${card('project-0', 'LOST-ISLAND')}</a>
+          <a href="https://github.com/arda6401/NovaTab" target="_blank">${card('project-1', 'NovaTab')}</a>
+        </div>
+        <div class="row pair">
+          <a href="https://github.com/arda6401/KitchenChaos" target="_blank">${card('project-2', 'KitchenChaos')}</a>
+          <a href="https://github.com/arda6401/Time-brawl" target="_blank">${card('project-3', 'Time-brawl')}</a>
+        </div>
+        <div class="row quad">
+          <a href="https://instagram.com/arda._src01" target="_blank">${card('link-0', 'Instagram')}</a>
+          <a href="https://github.com/arda6401" target="_blank">${card('link-1', 'GitHub')}</a>
+          <a href="https://discord.gg/ardaa64" target="_blank">${card('link-2', 'Discord')}</a>
+          <a href="mailto:ardatutku999@gmail.com">${card('link-3', 'Email')}</a>
+        </div>
+        <div class="row full">${card('footer', 'Footer')}</div>
+      `;
+    }
+    function setMode(m) { mode = m; render(); }
+    render();
+  </script>
+</body>
+</html>

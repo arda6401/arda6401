@@ -1,0 +1,111 @@
+{
+  "username": "arda6401",
+  "displayName": "ARDA",
+  "role": "Backend & game server developer building a 3D battle royale",
+  "location": "Adana, Turkey",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building a 3D battle royale game with multiplayer networking",
+      "date": "today"
+    },
+    {
+      "message": "tuning dedicated server architecture and C# game logic",
+      "date": "this week"
+    },
+    {
+      "message": "working on LOST-ISLAND, NovaTab, and KitchenChaos",
+      "date": "last month"
+    },
+    {
+      "message": "low-level TCP/UDP protocols and Linux server automation",
+      "date": "2025"
+    },
+    {
+      "message": "init: backend & Unity game developer, Adana",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Unity", "icon": "unity" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "LOST-ISLAND",
+      "url": "https://github.com/arda6401/LOST-ISLAND",
+      "description": "Survival island game project built with Unity and C#.",
+      "language": "C#",
+      "tags": ["game", "unity", "3d"]
+    },
+    {
+      "name": "NovaTab",
+      "url": "https://github.com/arda6401/NovaTab",
+      "description": "Modern browser new-tab extension and productivity hub.",
+      "language": "JavaScript",
+      "tags": ["web", "extension", "ui"]
+    },
+    {
+      "name": "KitchenChaos",
+      "url": "https://github.com/arda6401/KitchenChaos",
+      "description": "Fast-paced cooperative kitchen game mechanics in Unity.",
+      "language": "C#",
+      "tags": ["unity", "csharp", "game"]
+    },
+    {
+      "name": "Time-brawl",
+      "url": "https://github.com/arda6401/Time-brawl",
+      "description": "Time-based experimental project written in C++.",
+      "language": "C++",
+      "tags": ["cpp", "experimental", "game"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@arda._src01",
+      "url": "https://instagram.com/arda._src01",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@arda6401",
+      "url": "https://github.com/arda6401",
+      "icon": "github"
+    },
+    {
+      "label": "Discord",
+      "handle": "ardaa64",
+      "url": "https://discord.gg/ardaa64",
+      "icon": "discord"
+    },
+    {
+      "label": "Email",
+      "handle": "ardatutku999@gmail.com",
+      "url": "mailto:ardatutku999@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
